@@ -5,6 +5,7 @@ Los textos, documentos, prompts y scripts que aparecen en los vídeos del canal 
 | Serie | Carpeta | Vídeos |
 |---|---|---|
 | Copilot Studio paso a paso | [copilot-studio](copilot-studio) | [Lista de YouTube](https://www.youtube.com/playlist?list=PLOuZ1fPB6yWc) |
+| Microsoft Foundry paso a paso | [microsoft-foundry](microsoft-foundry) | [Lista de YouTube](https://www.youtube.com/playlist?list=PLEhAnxTYbztc) |
 
 Los nombres de empresas, cuentas y personas son de ejemplo: cámbialos por los tuyos y pruébalo todo antes de usarlo en tu trabajo.
 
