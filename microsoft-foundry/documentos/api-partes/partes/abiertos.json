@@ -1,0 +1,23 @@
+{
+  "total": 3,
+  "partes": [
+    {
+      "numero": 1042,
+      "asunto": "Luna delantera rota",
+      "estado": "Pendiente de factura",
+      "fecha": "2025-12-10"
+    },
+    {
+      "numero": 1043,
+      "asunto": "Golpe en un aparcamiento",
+      "estado": "En peritación",
+      "fecha": "2025-12-14"
+    },
+    {
+      "numero": 1044,
+      "asunto": "Luna trasera rota",
+      "estado": "Pendiente de revisión",
+      "fecha": "2025-12-18"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "Partes de Albora Seguros",
+    "version": "1.0",
+    "description": "Consulta de partes de siniestro. Solo lectura."
+  },
+  "servers": [
+    {
+      "url": "https://TU-DIRECCION"
+    }
+  ],
+  "paths": {
+    "/partes/{numero}.json": {
+      "get": {
+        "operationId": "consultarParte",
+        "description": "Devuelve un parte por su número: estado, taller y observaciones.",
+        "parameters": [
+          {
+            "name": "numero",
+            "in": "path",
+            "required": true,
+            "description": "Número del parte, por ejemplo 1042",
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Correcto",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "numero": {
+                      "type": "integer"
+                    },
+                    "vehiculo": {
+                      "type": "string"
+                    },
+                    "asunto": {
+                      "type": "string"
+                    },
+                    "estado": {
+                      "type": "string"
+                    },
+                    "fecha": {
+                      "type": "string"
+                    },
+                    "taller": {
+                      "type": "string"
+                    },
+                    "observaciones": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No existe ese parte"
+          }
+        }
+      }
+    },
+    "/partes/abiertos.json": {
+      "get": {
+        "operationId": "listarPartesAbiertos",
+        "description": "Devuelve la lista de partes abiertos con su estado.",
+        "responses": {
+          "200": {
+            "description": "Correcto",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
