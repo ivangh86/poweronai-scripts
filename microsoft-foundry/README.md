@@ -10,5 +10,6 @@ Las instrucciones, documentos y archivos de ejemplo de la serie [Microsoft Found
 | [03-herramienta-partes.md](03-herramienta-partes.md) | Conectar la herramienta, qué añadir a las instrucciones y preguntas de prueba | [Conecta tu agente con el programa de tu empresa](https://youtu.be/APCjFSfwsiU) |
 | [documentos/api-partes](documentos/api-partes) | El programa de ejemplo: archivo OpenAPI y partes | [Conecta tu agente con el programa de tu empresa](https://youtu.be/APCjFSfwsiU) |
 | [documentos/factura-taller.pdf](documentos/factura-taller.pdf) | La factura de ejemplo que se lee en el vídeo | [Saca los datos de una factura sin pedírselo a un chat](https://youtu.be/HliKGUg5-gE) |
+| [pregunta.py](pregunta.py) | Preguntarle al agente desde tu propio código | [Llama a tu agente desde tu propia aplicación](https://youtu.be/wpIgScfbv6s) |
 
 Cambia el nombre de la empresa, los contactos y las normas por los tuyos antes de usarlos. Los documentos son de ejemplo: no son una póliza de verdad.
