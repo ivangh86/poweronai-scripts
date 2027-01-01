@@ -30,4 +30,4 @@ Ha llegado un archivo nuevo. Usa su nombre. Si es una solicitud de vacaciones, a
 Vacaciones - Javier Ortega - del 14 al 18 de junio.docx
 ```
 
-**Antes de publicar:** cada aviso gasta créditos, y la licencia de Microsoft 365 Copilot no los cubre. El agente actúa con la cuenta de quien creó el desencadenador. Si solo estabas probando, bórralo y comprueba en la ficha del agente que ya no está.
+**Antes de publicar:** cada aviso consume créditos. No cuentes con que la licencia de Microsoft 365 Copilot los cubra: haz la cuenta como si se cobraran ([12-cuanto-cuesta-un-agente.md](12-cuanto-cuesta-un-agente.md)). El agente actúa con la cuenta de quien creó el desencadenador. Si solo estabas probando, bórralo y comprueba en la ficha del agente que ya no está.

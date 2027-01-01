@@ -17,5 +17,7 @@ Los textos, documentos y fórmulas de la serie [Copilot Studio paso a paso](http
 | [documentos/examen-veinte-preguntas.csv](documentos/examen-veinte-preguntas.csv) | Las veinte preguntas con su respuesta esperada | [¿Cómo sé que contesta bien? Veinte preguntas de golpe](https://youtu.be/y3spCw4DPhY) |
 | [09-uso-del-equipo.md](09-uso-del-equipo.md) | Encargo por pasos y dominio permitido | [Un agente que maneja el ordenador por ti](https://youtu.be/gcAPV5gHc20) |
 | [10-memoria-y-capacidad.md](10-memoria-y-capacidad.md) | Instrucciones, capacidad y mensajes de prueba | [¿Puede un agente acordarse de ti?](https://youtu.be/hO4ogaGXI-U) |
+| [11-pago-por-uso-con-freno.md](11-pago-por-uso-con-freno.md) | Pasos para activar el pago por uso, con aviso y límite | [Activa el pago por uso sin llevarte un susto](https://youtu.be/LBE3eAHW7Jg) |
+| [12-cuanto-cuesta-un-agente.md](12-cuanto-cuesta-un-agente.md) | La cuenta de lo que gasta un agente que trabaja solo | [¿Cuánto cuesta un agente que trabaja solo?](https://youtu.be/Y2NZctXeHio) |
 
 Cambia el nombre de la empresa, los contactos y las normas por los tuyos antes de usarlos.
